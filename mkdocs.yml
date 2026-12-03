@@ -1,0 +1,80 @@
+site_name: CCE 5051 · DevOps Lab
+site_description: Hands-on lab exercises for CCE 5051 (DevOps Lab)
+site_url: https://cce5051-2026-lab.github.io/
+repo_url: https://github.com/cce5051-2026-lab/cce5051-2026-lab.github.io
+repo_name: cce5051-2026-lab
+edit_uri: ""
+
+# The lab content lives in ./labs (this repository is for labs only)
+docs_dir: labs
+
+theme:
+  name: material
+  icon:
+    logo: material/source-branch
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - navigation.tracking
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - search.highlight
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: index.md
+  - Lab 01 · Advanced Git:
+      - lab01-advanced-git/index.md
+      - 0 · Setup: lab01-advanced-git/00-setup.md
+      - 1 · Anatomy of a conflict: lab01-advanced-git/01-anatomy-of-a-conflict.md
+      - 2 · Multi-file conflicts: lab01-advanced-git/02-multi-file-conflicts.md
+      - 3 · Rebase with repeated conflicts: lab01-advanced-git/03-rebase-conflicts.md
+      - 4 · Reset vs revert: lab01-advanced-git/04-reset-vs-revert.md
+      - 5 · Disaster recovery with reflog: lab01-advanced-git/05-reflog-recovery.md
+      - 6 · Interactive rebase: lab01-advanced-git/06-interactive-rebase.md
+      - 7 · rebase --onto & force-with-lease: lab01-advanced-git/07-onto-and-force-with-lease.md
+      - 8 · Merge vs rebase strategies: lab01-advanced-git/08-merge-strategies.md
+      - 9 · Capstone · worktrees & parallel agents: lab01-advanced-git/09-capstone-worktrees.md
+      - Submission & grading: lab01-advanced-git/submission.md
+      - Cheat sheet: lab01-advanced-git/cheatsheet.md
