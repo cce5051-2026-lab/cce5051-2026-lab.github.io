@@ -46,6 +46,8 @@ Every lab starts with the **core steps**. Sections marked **If you finish early*
     - A GitHub account you can log in to from the lab machine
     - A terminal on a Linux lab machine with Git, Python 3 and Docker Desktop
     - A text editor you are comfortable with (`nano`, `vim`, VS Code, …)
+    - **From Lab 02:** the lab tools, installed once with one script: see
+      [Setting up the lab tools](setup-tools.md)
     - **From Lab 09:** your own AWS free-tier account, set up as homework before the lab. If you
       can't create one, pair up with a classmate who has one.
 

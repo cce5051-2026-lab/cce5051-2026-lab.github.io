@@ -64,3 +64,4 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Setting up the lab tools: setup-tools.md
