@@ -64,17 +64,3 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Lab 01 · Advanced Git:
-      - lab01-advanced-git/index.md
-      - 0 · Setup: lab01-advanced-git/00-setup.md
-      - 1 · Anatomy of a conflict: lab01-advanced-git/01-anatomy-of-a-conflict.md
-      - 2 · Multi-file conflicts: lab01-advanced-git/02-multi-file-conflicts.md
-      - 3 · Rebase with repeated conflicts: lab01-advanced-git/03-rebase-conflicts.md
-      - 4 · Reset vs revert: lab01-advanced-git/04-reset-vs-revert.md
-      - 5 · Disaster recovery with reflog: lab01-advanced-git/05-reflog-recovery.md
-      - 6 · Interactive rebase: lab01-advanced-git/06-interactive-rebase.md
-      - 7 · rebase --onto & force-with-lease: lab01-advanced-git/07-onto-and-force-with-lease.md
-      - 8 · Merge vs rebase strategies: lab01-advanced-git/08-merge-strategies.md
-      - 9 · Capstone · worktrees & parallel agents: lab01-advanced-git/09-capstone-worktrees.md
-      - Submission & grading: lab01-advanced-git/submission.md
-      - Cheat sheet: lab01-advanced-git/cheatsheet.md
