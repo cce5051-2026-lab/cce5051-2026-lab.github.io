@@ -65,3 +65,13 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Setting up the lab tools: setup-tools.md
+  - Lab 01 · Git in practice:
+      - lab01-git-in-practice/index.md
+      - 0 · Setup: lab01-git-in-practice/00-setup.md
+      - 1 · Commits that tell a story: lab01-git-in-practice/01-commits.md
+      - 2 · A shared commit hook: lab01-git-in-practice/02-shared-hooks.md
+      - 3 · A teammate pushes first: lab01-git-in-practice/03-teammate-pushes-first.md
+      - 4 · A pull request: lab01-git-in-practice/04-pull-request.md
+      - 5 · A release and a workflow: lab01-git-in-practice/05-release-and-workflow.md
+      - 6 · Check, submit and clean up: lab01-git-in-practice/06-submit-and-clean-up.md
+      - If you finish early: lab01-git-in-practice/07-if-you-finish-early.md

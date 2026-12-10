@@ -11,7 +11,7 @@ step further, from your laptop all the way to a monitored deployment in the clou
 
 | Lab | Topic | You will practise |
 |---|---|---|
-| Lab 01 | Git in practice | good commits and commit messages, a shared commit hook, branches, fixing a merge conflict, a pull request on GitHub, trunk-based vs GitFlow |
+| [Lab 01](lab01-git-in-practice/index.md) | Git in practice | good commits and commit messages, a shared commit hook, branches, fixing a merge conflict, a pull request on GitHub, trunk-based vs GitFlow |
 | Lab 02 | Code quality and CI | linting with ruff, unit and integration tests with pytest, GitHub Actions, commit message checks, GitHub secrets, secret scanning |
 | Lab 03 | Containerising the app | Dockerfiles for all three parts of the app, multi-stage builds, image scanning with Trivy, publishing images to GitHub Container Registry |
 | Lab 04 | Docker Compose | running the whole app with one command, volumes for data, separate networks for the frontend and the database |
