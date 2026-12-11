@@ -5,7 +5,7 @@ you were working. You fix a rejected push and the merge conflict that follows.
 
 ## Why
 
-In lesson 03 every conflict happened between two branches on your own laptop. On a team, the other
+In [lesson 03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html#b3) every conflict happened between two branches on your own laptop. On a team, the other
 side of the conflict is usually a teammate's commit that is already on GitHub. Git then refuses
 your push, and `git pull` has to merge their work with yours first.
 
@@ -108,7 +108,7 @@ Automatic merge failed; fix conflicts and then commit the result.
 `git pull` is two steps: `git fetch` downloads the new commits into `origin/main`, then
 `git merge origin/main` merges them into your `main`, because you set `pull.rebase false`. Both
 sides changed the same line since the commit they share, so Git cannot choose, exactly as in
-lesson 03.
+[lesson 03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html#b3).
 
 ```bash
 git status                  # both modified:   events.py

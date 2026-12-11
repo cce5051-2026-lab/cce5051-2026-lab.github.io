@@ -6,7 +6,7 @@ secret file that Git never sees.
 ## Why
 
 One change per commit, with a message that says what kind of change it is, lets a teammate scan the
-history and find the commit that broke something. Recall the format from lesson 02:
+history and find the commit that broke something. Recall the format from [lesson 02](https://cce5051-2026-lab.github.io/cdc-5001/lessons/02.git-basics-commit-hooks.html#b2):
 
 ```text
 type(scope): subject

@@ -5,7 +5,7 @@
 ## Why
 
 A branch name moves forward with every commit. A **tag** stays on one commit for ever, so months
-later anyone can find, build or compare exactly what was released. In lesson 04 you saw that in
+later anyone can find, build or compare exactly what was released. In [lesson 04](https://cce5051-2026-lab.github.io/cdc-5001/lessons/04.git-workflows.html#b3) you saw that in
 trunk-based development a release is usually just a tag on `main`.
 
 ## 5.1 Tag the release
@@ -43,7 +43,7 @@ On GitHub, open the branch menu, then the **Tags** tab: `v1.0.0` is there.
 
 ## 5.2 Which workflow was this?
 
-Look at your history with `git lg`, and recall the comparison from lesson 04:
+Look at your history with `git lg`, and recall the comparison from [lesson 04](https://cce5051-2026-lab.github.io/cdc-5001/lessons/04.git-workflows.html#b4):
 
 | | GitFlow | Trunk-based development |
 |---|---|---|
@@ -52,7 +52,7 @@ Look at your history with `git lg`, and recall the comparison from lesson 04:
 | A release | a `release/*` branch, then a tag on `main` | a tag on `main` |
 | Fits | planned releases, several versions in use | frequent deploys, one version live |
 
-GitHub flow, from lesson 03, is a simple form of trunk-based development: short branches that join
+GitHub flow, from [lesson 03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html#b4), is a simple form of trunk-based development: short branches that join
 `main` through a pull request.
 
 ## Check

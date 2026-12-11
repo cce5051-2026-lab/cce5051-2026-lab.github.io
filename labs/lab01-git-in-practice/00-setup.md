@@ -70,7 +70,7 @@ git config --global credential.helper 'cache --timeout=10800'
 ```
 
 - **`pull.rebase false`** tells `git pull` to **merge** when your branch and GitHub's have both
-  moved on, as `git merge` did in lesson 03. Without a setting, newer Git refuses such a pull with
+  moved on, as `git merge` did in [lesson 03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html#b2). Without a setting, newer Git refuses such a pull with
   `fatal: Need to specify how to reconcile divergent branches`. You meet this case in step 3.
 - **`credential.helper cache`** keeps your token **in memory only**, for 3 hours (10 800 seconds).
   Nothing is written to disk, which matters on a shared machine. The clean-up script in step 6

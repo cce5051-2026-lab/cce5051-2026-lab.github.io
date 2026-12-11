@@ -3,9 +3,13 @@
 Hands-on lab sessions for **CCE 5051 – DevOps Lab**. Each lab is self-contained and
 designed to fit one **3-hour** lab session on the Linux lab machines.
 
-The labs follow the order of the CCE 5001 lessons. From Lab 2 onward you work on the same small
+The labs follow the order of the [CCE 5001 lessons](https://cce5051-2026-lab.github.io/cdc-5001/). From Lab 2 onward you work on the same small
 **notes app**: a web frontend, a Python API and a PostgreSQL database. Each lab takes that app one
 step further, from your laptop all the way to a monitored deployment in the cloud.
+
+[Start Lab 01 →](lab01-git-in-practice/index.md){ .md-button .md-button--primary }
+[Lesson pages](https://cce5051-2026-lab.github.io/cdc-5001/){ .md-button }
+[Lab tools](setup-tools.md){ .md-button }
 
 ## Labs
 
@@ -25,6 +29,15 @@ step further, from your laptop all the way to a monitored deployment in the clou
 | Lab 12 | Capstone | taking a fresh app from repo to a monitored deploy, end to end |
 
 Each lab gets a link here when it is published.
+
+## Lessons
+
+The matching lecture course is **CCE 5001 · DevOps for Cloud**. Each lesson page has a hands-on
+exercise, homework and a short quiz; the labs build on them.
+
+- [Lessons 02 to 04 · Git](https://cce5051-2026-lab.github.io/cdc-5001/lessons/02.git-basics-commit-hooks.html): commits, commit hooks,
+  branches, merge conflicts, pull requests and workflows, practised on a team project in Lab 01.
+- [All lessons](https://cce5051-2026-lab.github.io/cdc-5001/)
 
 ## How every lab works
 

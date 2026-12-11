@@ -107,7 +107,7 @@ branch. Reply *"Done"* to the review comment and click **Resolve conversation**.
 ## 4.5 Merge, and bring your laptop up to date
 
 On the PR page, click **Merge pull request**, then **Confirm merge**. Leave the button on its
-default, *Create a merge commit*: that is the merge from lesson 03. Then click **Delete branch**.
+default, *Create a merge commit*: that is the merge from [lesson 03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html#b4). Then click **Delete branch**.
 
 The merge happened on GitHub, so your laptop does not have it yet:
 

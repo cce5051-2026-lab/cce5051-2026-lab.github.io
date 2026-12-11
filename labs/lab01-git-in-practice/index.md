@@ -1,6 +1,6 @@
 # Lab 01 · Git in practice
 
-In lessons 02 to 04 you practised Git on a small `git-hooks-practice` folder. In this lab you use
+In lessons [02](https://cce5051-2026-lab.github.io/cdc-5001/lessons/02.git-basics-commit-hooks.html), [03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html) and [04](https://cce5051-2026-lab.github.io/cdc-5001/lessons/04.git-workflows.html) you practised Git on a small `git-hooks-practice` folder. In this lab you use
 the same skills the way a team does, on a fresh project in your own GitHub repository. You will:
 
 - set Git up properly on a lab machine, and sign in to GitHub safely

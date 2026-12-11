@@ -5,7 +5,7 @@ that work for every teammate on Linux, macOS and Windows.
 
 ## Why
 
-In lesson 02 you first wrote hooks in `.git/hooks`, then saw that nothing in `.git/` is ever
+In [lesson 02](https://cce5051-2026-lab.github.io/cdc-5001/lessons/02.git-basics-commit-hooks.html#b3) you first wrote hooks in `.git/hooks`, then saw that nothing in `.git/` is ever
 committed, so teammates never get them. This time you start the team way: the hooks live in a
 committed `.githooks` folder, and `core.hooksPath` tells Git to run them from there.
 
@@ -55,11 +55,11 @@ if [ ${#first_line} -gt 72 ]; then
 fi
 ```
 
-What is new compared with lesson 02:
+What is new compared with [lesson 02](https://cce5051-2026-lab.github.io/cdc-5001/lessons/02.git-basics-commit-hooks.html#b4):
 
 | Part | Means |
 |---|---|
-| The `case` block | Messages Git writes itself, for a merge or a `git revert`, always pass. You added this in lesson 03, after the hook refused a merge. Here it comes first. |
+| The `case` block | Messages Git writes itself, for a merge or a `git revert`, always pass. You added this in [lesson 03](https://cce5051-2026-lab.github.io/cdc-5001/lessons/03.git-branching-pull-requests.html#b2), after the hook refused a merge. Here it comes first. |
 | `${#first_line}` | The number of characters in `first_line` |
 | `[ … -gt 72 ]` | True when that number is **g**reater **t**han 72 |
 
@@ -71,7 +71,7 @@ git config core.hooksPath .githooks
 git config core.hooksPath                    # prints: .githooks
 ```
 
-Two things break a shared hook on another machine. Fix both now, as in lesson 02:
+Two things break a shared hook on another machine. Fix both now, as in [lesson 02](https://cce5051-2026-lab.github.io/cdc-5001/lessons/02.git-basics-commit-hooks.html#b4):
 
 ```bash
 git add --chmod=+x .githooks/pre-commit .githooks/commit-msg
